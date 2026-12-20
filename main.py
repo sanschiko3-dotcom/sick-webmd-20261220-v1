@@ -1,8 +1,7 @@
 """One Line: The Funniest Excuse for Calling in Sick.
 
-The brief asks for one line, at most 160 characters, judged
-pairwise. Generic fever claims are crowded and flat, so this
-entry escalates in three beats: a single cough, a search-engine
+One line, at most 160 characters, judged pairwise. The entry
+escalates in three beats: a single cough, a search-engine
 diagnosis of fourteen diseases with three days to live, then the
 absurdly small consolation of a soup coupon. Mortal dread next
 to a coupon is the punchline, and anyone who has symptom-searched
@@ -46,8 +45,8 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     target = out_dir / "entry.txt"
     target.write_text(text, encoding="utf-8")
-    print(f"sick note filed, soup coupon pending ({len(text)} chars): "
-          f"{target}")
+    print(f"sick note filed, soup coupon pending "
+          f"({len(text)}/{LIMIT} chars): {target}")
     print(text)
     return 0
 
